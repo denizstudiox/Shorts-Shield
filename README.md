@@ -19,5 +19,19 @@ Shorts Shield is a lightweight, zero-overhead browser extension (Manifest V3) th
 ## Usage
 Click the Shorts Shield icon in your browser toolbar to open the settings panel. Use the toggle switch to enable or disable the blocking functionality. The page will automatically reload to apply your preferences.
 
-## Authors
+## Store Description (For Chrome Web Store)
+*You can use this text when publishing your extension to the store.*
+
+**English:**
+> Tired of endless scrolling and distracting short videos? **Shorts Shield** is the ultimate, lightweight solution to permanently hide YouTube Shorts anywhere on the platform natively. 
+> Designed with a zero-performance-cost Architecture, it seamlessly removes all Shorts shelves, sidebar tabs, grids, and recommendation panels without leaving any ugly empty spaces or causing infinite layout loop bugs that plague other blockers.
+> Works smoothly with both Desktop Chrome and mobile Kiwi Browser. Reclaim your focus and enjoy a clean, distraction-free YouTube experience.
+
+**Türkçe (Turkish):**
+> Sürekli kaydırma döngüsünden ve dikkatinizi dağıtan kısa videolardan sıkıldınız mı? **Shorts Shield**, platformun neresinde olursa olsun YouTube Shorts videolarını tamamen ve yerel olarak gizleyen en güçlü ve hafif çözümdür. 
+> Sıfır performans kaybı mimarisiyle tasarlanan uzantı; Shorts panellerini, yan menü sekmelerini ve öneri listelerini devasa iğrenç boşluklar bırakmadan ve diğer eklentilerde görülen "sonsuz yükleme" hatalarına düşmeden anında yok eder.
+> Masaüstü Chrome ve mobil Kiwi Browser ile tam uyumludur. Odaklanmanızı geri kazanın ve tertemiz bir YouTube deneyiminin tadını çıkarın.
+
+## Authors & License
 Developed by **Apeira Studios**.
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
