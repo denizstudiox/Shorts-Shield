@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - Shorts Shield</title>
+    <style>
+        :root {
+            --bg-color: #121212;
+            --surface-color: #1e1e1e;
+            --text-primary: #e0e0e0;
+            --text-secondary: #aaaaaa;
+            --accent-color: #ff3333;
+            --border-color: #333333;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-primary);
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 40px;
+            background-color: var(--surface-color);
+            border-radius: 12px;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+            border: 1px solid var(--border-color);
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 40px;
+            padding-bottom: 20px;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .logo {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 16px;
+        }
+
+        .logo svg {
+            width: 48px;
+            height: 48px;
+            margin-right: 12px;
+        }
+
+        h1 {
+            margin: 0;
+            font-size: 28px;
+            color: #ffffff;
+            font-weight: 700;
+        }
+
+        .date {
+            color: var(--text-secondary);
+            font-size: 14px;
+            margin-top: 8px;
+        }
+
+        h2 {
+            color: var(--accent-color);
+            font-size: 20px;
+            margin-top: 32px;
+            padding-bottom: 8px;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        p,
+        li {
+            font-size: 15px;
+            color: #cccccc;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        li {
+            margin-bottom: 10px;
+        }
+
+        strong {
+            color: #ffffff;
+        }
+
+        .footer {
+            margin-top: 50px;
+            text-align: center;
+            font-size: 13px;
+            color: var(--text-secondary);
+            border-top: 1px solid var(--border-color);
+            padding-top: 20px;
+        }
+
+        a {
+            color: var(--accent-color);
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        @media (max-width: 850px) {
+            .container {
+                margin: 20px;
+                padding: 24px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <div class="header">
+            <div class="logo">
+                <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path
+                        d="M12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22Z"
+                        fill="#ff0000" />
+                    <path d="M9 16L16 12L9 8V16Z" fill="white" />
+                    <path d="M4 4L20 20" stroke="white" stroke-width="2" stroke-linecap="round" />
+                </svg>
+            </div>
+            <h1>Privacy Policy</h1>
+            <div class="date">Effective Date: March 17, 2026 | Developed by <strong>Apeira Studios</strong></div>
+        </div>
+
+        <h2>1. Introduction</h2>
+        <p>Welcome to <strong>Shorts Shield</strong>. We respect your privacy and are deeply committed to protecting it.
+            This Privacy Policy explains our practices regarding the collection, use, and handling of information when
+            you use our Chrome Extension to enhance your YouTube experience.</p>
+
+        <h2>2. Zero Data Collection</h2>
+        <p>We believe in absolute data minimization. The Shorts Shield browser extension <strong>does not collect,
+                store, transmit, or share any personal data, usage data, or browsing history.</strong></p>
+        <ul>
+            <li><strong>Local Storage:</strong> The extension solely uses your browser's local storage
+                (`chrome.storage.local`) to remember your personal preference (i.e., whether the blocker is turned "On"
+                or "Off"). This switch state never leaves your local device.</li>
+            <li><strong>Web Permissions:</strong> The extension requests navigational and host permissions
+                (`*://*.youtube.com/*`) strictly to execute CSS styling that visually masks Shorts and to intercept URL
+                requests to `/shorts/`. These permissions are never used to monitor, scrape, or log your activity. The
+                processing happens entirely in your local browser instance.</li>
+        </ul>
+
+        <h2>3. Third-Party Services</h2>
+        <p>We value your trust. Shorts Shield <strong>does not</strong> integrate with any third-party analytics,
+            background trackers, telemetry software, or advertising networks. Your data is not sold, traded, or
+            otherwise transferred to any outside parties.</p>
+
+        <h2>4. Changes to This Policy</h2>
+        <p>Because the extension operates solely on your local machine without any remote telemetry, our privacy
+            practices are unlikely to change. However, we may update this Privacy Policy to comply with future Chrome
+            Web Store guidelines. Any updates will be reflected by a revised "Effective Date" at the top of this page.
+        </p>
+
+        <h2>5. Contact Us</h2>
+        <p>If you have any questions, suggestions, or concerns regarding our Privacy Policy or the security of Shorts
+            Shield, please do not hesitate to contact our developer team at Apeira Studios through the <a
+                href="https://github.com/denizstudiox/Shorts-Shield" target="_blank">official GitHub repository</a> or
+            the Chrome Web Store support tab.</p>
+
+        <div class="footer">
+            &copy; 2024 Apeira Studios. All rights reserved. <br>
+            Shorts Shield is an independent project and is not affiliated with Google or YouTube.
+        </div>
+    </div>
+
+</body>
+
+</html>
