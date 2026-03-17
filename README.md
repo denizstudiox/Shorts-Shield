@@ -32,6 +32,10 @@ Click the Shorts Shield icon in your browser toolbar to open the settings panel.
 > Sıfır performans kaybı mimarisiyle tasarlanan uzantı; Shorts panellerini, yan menü sekmelerini ve öneri listelerini devasa iğrenç boşluklar bırakmadan ve diğer eklentilerde görülen "sonsuz yükleme" hatalarına düşmeden anında yok eder.
 > Masaüstü Chrome ve mobil Kiwi Browser ile tam uyumludur. Odaklanmanızı geri kazanın ve tertemiz bir YouTube deneyiminin tadını çıkarın.
 
+## Privacy Policy
+We believe in absolute privacy. **Shorts Shield does not collect, store, or transmit any user data.** 
+For full details required by the Chrome Web Store, please read our complete [Privacy Policy](PRIVACY.md).
+
 ## Authors & License
 Developed by **Apeira Studios**.
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
